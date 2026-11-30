@@ -605,6 +605,11 @@
 	margin-top: 0;
 }
 
+/* display: inline-block above would otherwise beat the hidden attribute. */
+.gc-detail-link[hidden] {
+	display: none;
+}
+
 /* "Read our review" (added through the gc_format_event filter). */
 .gc-detail-link--review {
 	background: #fbff57;
